@@ -72,3 +72,19 @@ make docker-run-windows
 These commands use the Docker image from DockerHub and mount the local report directory to the container. Users do not need to build the Docker image locally or manually install R packages.
 
 Once the command finishes, the compiled report will be available in the `report` folder as `Report-1.html`. Open this file in a web browser to view the final report.
+
+## System Requirements
+
+Generating the report locally requires R, renv, and Pandoc version 2.8 or higher.
+
+To check whether Pandoc is installed, run the following command in the terminal:
+
+pandoc --version
+
+If Pandoc is not installed, download it from https://pandoc.org/installing.html before attempting to generate the report.
+
+Alternatively, users can generate the report using Docker by running:
+
+make docker-run
+
+The Docker image provides the required software environment, including Pandoc and the R packages needed to reproduce the report.
