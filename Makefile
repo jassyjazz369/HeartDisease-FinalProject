@@ -8,3 +8,13 @@ clean:
 
 install:
 	Rscript -e 'renv::restore(prompt = FALSE)'
+	
+	.PHONY: docker-run docker-run-windows
+
+docker-run:
+	mkdir -p report
+	docker run --rm --platform linux/amd64 -v "$(CURDIR)/report:/project/report" jassyjazz369/heart-disease:latest
+
+docker-run-windows:
+	mkdir -p report
+	docker run --rm --platform linux/amd64 -v "/$(CURDIR)/report:/project/report" jassyjazz369/heart-disease:latest

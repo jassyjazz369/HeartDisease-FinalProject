@@ -35,3 +35,40 @@ To generate the report, run:
     make
 To remove the generated report, run:
     make clean
+    
+    
+## Building the Docker Image
+
+To build the Docker image locally, open the terminal in the project directory and run:
+
+```bash
+docker build --platform linux/amd64 -t heart-disease .
+```
+
+The Docker image contains R, Pandoc, the project data, analysis code, and the required R packages managed through renv.
+
+## DockerHub
+
+The public Docker image is available at:
+
+https://hub.docker.com/r/jassyjazz369/heart-disease
+
+## Running the Automated Report
+
+Make sure Docker Desktop is installed and running before generating the report.
+
+For Mac and Linux users, run:
+
+```bash
+make docker-run
+```
+
+For Windows users using Git Bash, run:
+
+```bash
+make docker-run-windows
+```
+
+These commands use the Docker image from DockerHub and mount the local report directory to the container. Users do not need to build the Docker image locally or manually install R packages.
+
+Once the command finishes, the compiled report will be available in the `report` folder as `Report-1.html`. Open this file in a web browser to view the final report.
