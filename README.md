@@ -9,7 +9,7 @@ This project analyzes heart disease data from 270 patients. The analysis examine
 - code/data.R: Loads heart disease dataset.
 - code/Tables.R: Creates the summary table comparing patients by heart disease status.
 - code/Figures.R: Contains the code for creating the cholesterol histogram and maximum heart rate boxplot.
-- data/heart.data: Heart disease dataset used in the analysis.
+- data/heart.dat: Heart disease dataset used in the analysis.
 - Makefile: Instructions for generating the final report.
 
 ## How to Generate the Final Report
